@@ -12,16 +12,17 @@ export function Providers({ children }) {
   }));
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark">
+      <ThemeProvider attribute="class" defaultTheme="light" forcedTheme="light">
         {children}
         <Toaster
           position="bottom-center"
           toastOptions={{
             style: {
-              background: '#111118',
-              color: '#F9FAFB',
-              border: '1px solid rgba(255,255,255,0.08)',
+              background: '#FFFFFF',
+              color: '#111827',
+              border: '1px solid rgba(0,0,0,0.08)',
               borderRadius: '0.75rem',
+              boxShadow: '0 4px 16px rgba(0,0,0,0.10)',
             },
           }}
         />
